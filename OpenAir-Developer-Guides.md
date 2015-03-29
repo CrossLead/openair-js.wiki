@@ -1,0 +1,1 @@
+[NetSuite OpenAir SOAP API Reference Guide](http://www.openair.com/download/NetSuiteOpenAirSOAPAPIGuide.pdf)
